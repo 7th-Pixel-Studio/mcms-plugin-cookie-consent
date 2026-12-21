@@ -4,6 +4,7 @@
   "version": "1.0.0",
   "author": "7th Pixel Studio",
   "description": "A cookie banner with equal Accept and Reject buttons, a Cookie settings link to change the choice, and window.MCMS.consent for other plugins.",
+  "requires_mcms": ">=0.3.0",
   "templates": ["cookie_settings_link.json"],
   "js": ["cookie_consent.js"],
   "css": ["cookie_consent.css"],
