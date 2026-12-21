@@ -1,0 +1,22 @@
+{
+  "identifier": "cookie_settings_link",
+  "name": "Cookie settings link",
+  "kind": "component",
+  "description": "A link that reopens the cookie banner, for the footer.",
+  "tree": {
+    "version": 1,
+    "tree": {
+      "id": "99a83a6b-fe48-43e2-b493-20390591803b",
+      "component_id": "link",
+      "values": {
+        "href": "#cookie-settings",
+        "content": "Cookie settings",
+        "plugin": "cookie_consent:open",
+        "id": "99a83a6b-fe48-43e2-b493-20390591803b"
+      },
+      "style": {},
+      "data_context": {},
+      "children": []
+    }
+  }
+}

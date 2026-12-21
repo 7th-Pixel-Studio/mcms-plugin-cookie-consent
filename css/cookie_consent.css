@@ -1,0 +1,103 @@
+/* Cookie consent for MCMS. Colours come from the plugin's settings, or the theme. */
+
+.mcms-consent {
+  position: fixed;
+  inset: auto var(--space-md, 1rem) var(--space-md, 1rem);
+  z-index: 2147483000;
+  box-sizing: border-box;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm, 0.75rem) var(--space-lg, 1.5rem);
+  align-items: center;
+  justify-content: space-between;
+  max-width: var(--layout-content-width, 72rem);
+  margin-inline: auto;
+  padding: var(--space-md, 1rem) var(--space-lg, 1.5rem);
+  border: var(--border-width, 1px) solid var(--color-border, rgb(0 0 0 / 15%));
+  border-radius: var(--radius-lg, 0.75rem);
+  background: var(--plugin-cookie-consent-background, var(--color-surface, #fff));
+  color: var(--plugin-cookie-consent-text-color, var(--color-text, #111));
+  box-shadow: var(--shadow-lg, 0 10px 30px rgb(0 0 0 / 20%));
+  font-family: var(--font-family-body, inherit);
+  font-size: var(--font-size-sm, 0.9375rem);
+  line-height: var(--font-line-body, 1.5);
+}
+
+.mcms-consent--top {
+  inset: var(--space-md, 1rem) var(--space-md, 1rem) auto;
+}
+
+.mcms-consent[hidden] {
+  display: none;
+}
+
+.mcms-consent__message {
+  flex: 1 1 24rem;
+  margin: 0;
+  white-space: pre-line;
+}
+
+.mcms-consent__policy {
+  color: inherit;
+  text-decoration: underline;
+  white-space: nowrap;
+}
+
+.mcms-consent__actions {
+  display: flex;
+  flex: 0 0 auto;
+  gap: var(--space-sm, 0.75rem);
+}
+
+/* Both buttons look the same: rejecting is as easy as accepting. */
+.mcms-consent__button {
+  min-width: 7rem;
+  min-height: var(--size-control-height, 2.75rem);
+  padding: 0 var(--space-md, 1rem);
+  border: var(--border-width, 1px) solid
+    var(--plugin-cookie-consent-accent, var(--color-accent, #2563eb));
+  border-radius: var(--radius-md, 0.5rem);
+  background: var(--plugin-cookie-consent-accent, var(--color-accent, #2563eb));
+  color: var(--color-on-accent, #fff);
+  font: inherit;
+  font-weight: var(--font-weight-bold, 600);
+  cursor: pointer;
+}
+
+.mcms-consent__button:hover {
+  filter: brightness(1.1);
+}
+
+.mcms-consent__button:focus-visible,
+.mcms-consent__policy:focus-visible {
+  outline: 3px solid var(--color-focus, #2563eb);
+  outline-offset: 2px;
+}
+
+@media (max-width: 40rem) {
+  .mcms-consent {
+    inset: auto 0 0;
+    border-radius: var(--radius-lg, 0.75rem) var(--radius-lg, 0.75rem) 0 0;
+    padding: var(--space-md, 1rem);
+  }
+
+  .mcms-consent--top {
+    inset: 0 0 auto;
+    border-radius: 0 0 var(--radius-lg, 0.75rem) var(--radius-lg, 0.75rem);
+  }
+
+  .mcms-consent__actions {
+    flex: 1 1 100%;
+  }
+
+  .mcms-consent__button {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+}
+
+@media print {
+  .mcms-consent {
+    display: none;
+  }
+}

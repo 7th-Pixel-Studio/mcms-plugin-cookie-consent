@@ -1,0 +1,53 @@
+{
+  "identifier": "cookie_consent",
+  "name": "Cookie consent",
+  "version": "1.0.0",
+  "author": "7th Pixel Studio",
+  "description": "A cookie banner with equal Accept and Reject buttons, a Cookie settings link to change the choice, and window.MCMS.consent for other plugins.",
+  "templates": ["cookie_settings_link.json"],
+  "js": ["cookie_consent.js"],
+  "css": ["cookie_consent.css"],
+  "editor_js": [],
+  "editor_css": [],
+  "dependencies": [],
+  "settings": {
+    "message": {
+      "type": "long_text",
+      "label": "Message",
+      "default": "We use cookies to understand how this site is used. You can accept or reject them, and change your choice at any time.",
+      "required": true,
+      "max_length": 600
+    },
+    "accept_label": {"type": "text", "label": "Accept button", "default": "Accept", "required": true, "max_length": 40},
+    "reject_label": {"type": "text", "label": "Reject button", "default": "Reject", "required": true, "max_length": 40},
+    "policy_url": {
+      "type": "url",
+      "label": "Privacy policy address",
+      "help_text": "A page of the site (/privacy/) or a full address. Leave empty for no link.",
+      "max_length": 500
+    },
+    "policy_label": {"type": "text", "label": "Privacy policy link text", "default": "Privacy policy", "max_length": 60},
+    "position": {
+      "type": "choice",
+      "label": "Position",
+      "default": "bottom",
+      "required": true,
+      "choices": [
+        {"value": "bottom", "label": "Bottom of the screen"},
+        {"value": "top", "label": "Top of the screen"}
+      ]
+    },
+    "days": {
+      "type": "integer",
+      "label": "Remember the choice for (days)",
+      "help_text": "After this many days the banner asks again.",
+      "default": 180,
+      "required": true,
+      "minimum": 1,
+      "maximum": 395
+    },
+    "background": {"type": "color", "label": "Background", "help_text": "Empty: the theme's surface colour."},
+    "text_color": {"type": "color", "label": "Text colour", "help_text": "Empty: the theme's text colour."},
+    "accent": {"type": "color", "label": "Button colour", "help_text": "Empty: the theme's accent colour."}
+  }
+}
